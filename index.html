@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>6th</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>6th</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="stars">
+    <span class="star">★</span>
+    <span class="star">★</span>
+    <span class="star">★</span>
+    <span class="star">★</span>
+    <span class="star">★</span>
+  </div>
+  <h1>6th</h1>
+</header>
+
+<nav class="menu">
+  <button data-target="dictionary">القاموس</button>
+  <button data-target="round1">راوند 1</button>
+  <button data-target="round2">راوند 2</button>
+  <button data-target="round3">راوند 3</button>
+  <button data-target="verbs">راوند 4</button>
+</nav>
+
+<main>
+  <!-- القاموس -->
+  <section id="dictionary" class="content">
+    <h2>القاموس</h2>
+    <table id="dictionary-table">
+      <thead>
+        <tr><th>English</th><th>Arabic</th></tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <!-- راوند 1 -->
+  <section id="round1" class="content">
+    <h2>راوند 1</h2>
+    <div id="round1-word"></div>
+    <input type="text" id="round1-input" placeholder="اكتب الكلمة بالإنجليزي">
+    <button id="round1-check">check</button>
+    <div id="round1-feedback"></div>
+  </section>
+
+  <!-- راوند 2 -->
+  <section id="round2" class="content">
+    <h2>راوند 2</h2>
+    <div id="round2-word"></div>
+    <input type="text" id="round2-input" placeholder="اكتب الكلمة بالإنجليزي">
+    <button id="round2-check">check</button>
+    <div id="round2-feedback"></div>
+  </section>
+
+  <!-- راوند 3 -->
+  <section id="round3" class="content">
+    <h2>راوند 3</h2>
+    <div id="round3-words"></div>
+    <div id="round3-cards"></div>
+    <div id="round3-boxes"></div>
+    <button id="round3-check">check</button>
+    <div id="round3-feedback"></div>
+  </section>
+
+  <!-- راوند 4 – الأفعال -->
+  <section id="verbs" class="content">
+    <h2>الأفعال</h2>
+    <table id="verbs-table">
+      <thead>
+        <tr>
+          <th>Verb</th>
+          <th>Translation</th>
+          <th>Emoji</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <h3>1️⃣ Fill in the Blank – أكمل الفراغ</h3>
+    <p>اكتمي الجملة بالكلمة الصحيحة من القائمة: (travel, traveled, happen, happened, stop, stopped, need, needed, make, made, get, got, bring, brought, drive, drove)</p>
+    <div id="verb-test"></div>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
